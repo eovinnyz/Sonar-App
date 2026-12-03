@@ -3,6 +3,6 @@ window.SONAR_CONFIG={
   site:'https://eovinnyz.github.io',
   clientId:'8672015608-mhibd770745tj5utirosscdu26hdl5v9.apps.googleusercontent.com',
   apiKey:'AIzaSyDsQkdQ6GipmTtDdA-IVM_ZDMcRvkmNFjY',
-  catalogId:'1E4EyKwttmoNycfqjH-A2_QGAwH8qjffe',
-folderId:'1fqNFRp-o5rMaFFKlNMjPxo-LQbA_wdww'',supaUrl:'https://rhjpnxqdoudetseazokw.supabase.co',supaKey:'sb_publishable_fP7DGCykelbH1OfM_ic-4Q_7sBV2ZWI'}
+  catalogId:'',
+folderId:'',supaUrl:'https://rhjpnxqdoudetseazokw.supabase.co',supaKey:'sb_publishable_fP7DGCykelbH1OfM_ic-4Q_7sBV2ZWI'}
 ;
