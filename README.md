@@ -45,8 +45,3 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 - **1.20.x** — Novo desktop (barra lateral, painel Tocando agora, colunas ajustáveis, tamanho por painel); fila; gêneros; URLs por página; painel de edição do álbum.
 - **1.19.x** — Novo visual do início e do perfil do artista; fundos Grafite, OLED, Branco, Gradiente e Custom.
 - **1.18.x** — Cache local de capas e músicas; sessão única por conta (Supabase); Media Session; app Android.
-
-## Limitações conhecidas
-- O login do Google (upload) não funciona dentro do app Android; o admin envia pelo Chrome.
-- Capas de playlist e preferências de aparência ficam só no aparelho.
-- O Drive tem limite de download por arquivo; o app baixa cada música uma vez por aparelho.
