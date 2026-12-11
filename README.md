@@ -1,4 +1,4 @@
-# Sonar — versão 1.27.0
+# Sonar — versão 1.27.5
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular), pode ser instalado como app (PWA) e tem uma versão Android em `sonar-android`.
 
@@ -16,6 +16,18 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 | `supabase-sessoes.sql` | Antigo (sessão única). Não é mais usado a partir da 1.25.0 |
 | `supabase-plays.sql` | Cria o contador de reproduções de todos os aparelhos (rodar uma vez) |
 | `.nojekyll` | Manda o GitHub Pages publicar os arquivos como estão |
+
+## Se o biblioteca.json sumir do Drive
+1. Abra drive.google.com/drive/trash, procure `biblioteca.json` e use **Restaurar**: o ID continua o mesmo e nada mais precisa mudar.
+2. Se foi apagado de vez, na conta do admin vá em Conta → Google Drive → **Restaurar biblioteca** (usa a cópia automática deste aparelho ou um arquivo baixado antes). Depois copie o novo `catalogId` mostrado na tela para o seu `config.js`.
+3. Dica: de vez em quando use **Baixar backup** e guarde o arquivo.
+
+## Como publicar (GitHub Pages)
+1. Baixe o `sonar-github.zip` e **extraia** (o GitHub não abre zip).
+2. No repositório, use **Add file → Upload files** e arraste **os arquivos de dentro da pasta** (não a pasta `sonar-github`), incluindo `404.html` e a pasta `assets`.
+3. Se você já tem um `config.js` com as suas chaves, **não substitua** pelo do zip.
+4. **Commit changes**, espere 1 a 2 minutos e abra o site com **Ctrl+F5**.
+5. Confira a versão em Configurações. Se aparecer a antiga, limpe o cache (no app Android: Configurações do Android → Apps → Sonar → Armazenamento → Limpar cache).
 
 ## Configuração
 - **Dispositivos (Supabase):** rode `supabase-dispositivos.sql` no SQL Editor. O app lista os outros aparelhos logados na conta, deixa um controlar o outro e limita a 3 por vez (o 4º desconecta o mais antigo, se você confirmar).
@@ -38,7 +50,14 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 - **Aparência:** Grafite, Preto OLED, Branco e Custom (duas cores de gradiente), botão de gradiente da cor de destaque e tamanho de cada painel no PC.
 - **Notificações:** músicas novas e álbuns de quem você segue (sino e aviso do aparelho). Sem e-mail.
 
+## Endereços das páginas
+`/inicio` · `/buscar` · `/seguindo` · `/biblioteca` · `/biblioteca/nome-da-playlist` · `/descubra` · `/descubra/recs` · `/top-10` · `/top-50` · `/artistas/nome` · `/album/nome` · `/generos/nome` · `/conta` · `/conta/configuracoes/aparencia`
+
+## App Android (`sonar-android`)
+Projeto Kotlin que abre o site e liga notificação de mídia, Bluetooth e notificações de novidades. Compile no Android Studio (instruções em `LEIA-ME.md`). Refaça o APK sempre que a pasta mudar. O aviso de novidades chega com o app aberto ou em segundo plano; com o app fechado não chega, porque isso exigiria um servidor de notificações.
+
 ## Histórico das mudanças principais
+- **1.27.5** — **Início e Pesquisar 2.0:** atalhos das 8 últimas playlists/álbuns ouvidos e "Novo lançamento de" (só de artista que você segue) no lugar do banner; no celular o Descubra foi para o Buscar, com 6 estilos de música; no PC, buscas recentes ao clicar na busca e resultados com chips, melhor resultado e lista única; o X da busca agora apaga o texto. **Sliders** no lugar do "Ver tudo" (no PC dá para rolar com o mouse). **Celular:** barra de navegação flutuante estilo Instagram com o mini player em cima, tela infinita (precisa do APK novo), fundo dos álbuns e playlists sem faixa preta, player em tela cheia com Próximas, SongTree e deslizar a capa para trocar de faixa, letra que não volta ao início ao mexer na fila. **SongTree (Beta):** contribuidores de cada música (artista, feats e créditos), página Explorar, página de cada pessoa com colaboradores e músicas mais ouvidas, e participações/produções passam a contar na discografia e nas reproduções. Avisos de download e erros do Drive vão para as notificações (somem em 1 minuto, menos os erros do Drive). A origem da música deixou de mudar sozinha. Nomes longos rolam de lado a cada 1 minuto.
 - **1.27.0** — Cor de destaque **Sonar** (gradiente roxo e rosa da logo) como padrão e opção **Cor da capa** (muda com a música); nova página **Exibição** nas configurações (estilo dos painéis **Painéis** ou **Slim**, tamanho do conteúdo e modo desktop); larguras dos painéis e barra do player no estilo do Spotify; **Adicionar à playlist** abre uma janelinha ao lado do menu (PC) ou sobe do player; botão de **microfone** no player do PC e ícone de ampliar no celular para ver a **letra em tela cheia** (capa com show de luzes enquanto toca); o player mostra **de onde a música está tocando** (álbum, playlist, SonarTape, Top...) e abre essa página ao clicar; **SonarTapes fixas**, com várias variações e mixes por gênero (use "Sortear de novo" para trocar).
 - **1.26.0** — Player em tela cheia no celular no estilo do Spotify (play branco, botão de salvar em círculo, ícones de conectar, compartilhar e fila embaixo, nome do artista que rola quando é longo); **Mixar** passa a valer para a lista que está tocando mesmo se for ligado depois, e abre num painel no centro com botão OK; o painel **Conectar** abre ao lado do botão; sair da conta agora recarrega o app e sempre volta para o login; **backup da biblioteca** (cópia automática neste aparelho, botões Baixar backup e Restaurar biblioteca na página Google Drive do admin) e confirmação antes de criar uma biblioteca nova.
 - **1.25.2** — Login do admin no Google: se a biblioteca não for encontrada com a permissão padrão (acontece quando os arquivos foram criados por outro projeto/credencial do Google), o app pede a permissão completa do Drive uma vez e tenta de novo; a mensagem de erro agora mostra o motivo real.
