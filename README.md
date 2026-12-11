@@ -1,4 +1,4 @@
-# Sonar — versão 1.26.0
+# Sonar — versão 1.27.0
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular), pode ser instalado como app (PWA) e tem uma versão Android em `sonar-android`.
 
@@ -17,6 +17,24 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 | `supabase-plays.sql` | Cria o contador de reproduções de todos os aparelhos (rodar uma vez) |
 | `.nojekyll` | Manda o GitHub Pages publicar os arquivos como estão |
 
+## Se o biblioteca.json sumir do Drive
+1. Abra drive.google.com/drive/trash, procure `biblioteca.json` e use **Restaurar**: o ID continua o mesmo e nada mais precisa mudar.
+2. Se foi apagado de vez, na conta do admin vá em Conta → Google Drive → **Restaurar biblioteca** (usa a cópia automática deste aparelho ou um arquivo baixado antes). Depois copie o novo `catalogId` mostrado na tela para o seu `config.js`.
+3. Dica: de vez em quando use **Baixar backup** e guarde o arquivo.
+
+## Como publicar (GitHub Pages)
+1. Baixe o `sonar-github.zip` e **extraia** (o GitHub não abre zip).
+2. No repositório, use **Add file → Upload files** e arraste **os arquivos de dentro da pasta** (não a pasta `sonar-github`), incluindo `404.html` e a pasta `assets`.
+3. Se você já tem um `config.js` com as suas chaves, **não substitua** pelo do zip.
+4. **Commit changes**, espere 1 a 2 minutos e abra o site com **Ctrl+F5**.
+5. Confira a versão em Configurações. Se aparecer a antiga, limpe o cache (no app Android: Configurações do Android → Apps → Sonar → Armazenamento → Limpar cache).
+
+## Configuração
+- **Dispositivos (Supabase):** rode `supabase-dispositivos.sql` no SQL Editor. O app lista os outros aparelhos logados na conta, deixa um controlar o outro e limita a 3 por vez (o 4º desconecta o mais antigo, se você confirmar).
+- **Google Drive:** guarda músicas, capas e fotos. Só o admin envia. Siga os passos em Conta → Google Drive e cole `catalogId` e `folderId` no `config.js`.
+- **Supabase (grátis):** usado para sessão única por conta e para contar reproduções de todos os aparelhos. Coloque `supaUrl` e `supaKey` (chave publishable/anon, nunca a service_role) no `config.js` e rode os dois arquivos `.sql`.
+- **Gêneros:** por padrão aparecem os gêneros que você digitar no upload. Para fixar uma lista, adicione `generos:['Trap','Sertanejo',...]` no `config.js`.
+
 ## O que o app tem hoje
 - **Início, Buscar, Descubra, Biblioteca, Seguindo.** Descubra traz SonarTapes, recomendados, "Parecido com…", Tops (10, 20, 50 e 100), artistas e gêneros. Toda prateleira que passa da tela ganha **Ver tudo**.
 - **SonarTapes:** mixes gerados pelo app (de um artista, de artistas parceiros, mais tocadas…) com 2h40 a 3h30 de música e capa com as fotos dos artistas. "Sortear de novo" cria outra.
@@ -32,7 +50,14 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 - **Aparência:** Grafite, Preto OLED, Branco e Custom (duas cores de gradiente), botão de gradiente da cor de destaque e tamanho de cada painel no PC.
 - **Notificações:** músicas novas e álbuns de quem você segue (sino e aviso do aparelho). Sem e-mail.
 
+## Endereços das páginas
+`/inicio` · `/buscar` · `/seguindo` · `/biblioteca` · `/biblioteca/nome-da-playlist` · `/descubra` · `/descubra/recs` · `/top-10` · `/top-50` · `/artistas/nome` · `/album/nome` · `/generos/nome` · `/conta` · `/conta/configuracoes/aparencia`
+
+## App Android (`sonar-android`)
+Projeto Kotlin que abre o site e liga notificação de mídia, Bluetooth e notificações de novidades. Compile no Android Studio (instruções em `LEIA-ME.md`). Refaça o APK sempre que a pasta mudar. O aviso de novidades chega com o app aberto ou em segundo plano; com o app fechado não chega, porque isso exigiria um servidor de notificações.
+
 ## Histórico das mudanças principais
+- **1.27.0** — Cor de destaque **Sonar** (gradiente roxo e rosa da logo) como padrão e opção **Cor da capa** (muda com a música); nova página **Exibição** nas configurações (estilo dos painéis **Painéis** ou **Slim**, tamanho do conteúdo e modo desktop); larguras dos painéis e barra do player no estilo do Spotify; **Adicionar à playlist** abre uma janelinha ao lado do menu (PC) ou sobe do player; botão de **microfone** no player do PC e ícone de ampliar no celular para ver a **letra em tela cheia** (capa com show de luzes enquanto toca); o player mostra **de onde a música está tocando** (álbum, playlist, SonarTape, Top...) e abre essa página ao clicar; **SonarTapes fixas**, com várias variações e mixes por gênero (use "Sortear de novo" para trocar).
 - **1.26.0** — Player em tela cheia no celular no estilo do Spotify (play branco, botão de salvar em círculo, ícones de conectar, compartilhar e fila embaixo, nome do artista que rola quando é longo); **Mixar** passa a valer para a lista que está tocando mesmo se for ligado depois, e abre num painel no centro com botão OK; o painel **Conectar** abre ao lado do botão; sair da conta agora recarrega o app e sempre volta para o login; **backup da biblioteca** (cópia automática neste aparelho, botões Baixar backup e Restaurar biblioteca na página Google Drive do admin) e confirmação antes de criar uma biblioteca nova.
 - **1.25.2** — Login do admin no Google: se a biblioteca não for encontrada com a permissão padrão (acontece quando os arquivos foram criados por outro projeto/credencial do Google), o app pede a permissão completa do Drive uma vez e tenta de novo; a mensagem de erro agora mostra o motivo real.
 - **1.25.1** — Admin: o botão "Conectar ao Drive" agora procura a biblioteca que já existe no seu Drive e a recupera (juntando as músicas se houver mais de uma) em vez de criar uma pasta nova vazia; o `config.js` deixou de vir no zip para não apagar seus IDs.
@@ -45,3 +70,8 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 - **1.20.x** — Novo desktop (barra lateral, painel Tocando agora, colunas ajustáveis, tamanho por painel); fila; gêneros; URLs por página; painel de edição do álbum.
 - **1.19.x** — Novo visual do início e do perfil do artista; fundos Grafite, OLED, Branco, Gradiente e Custom.
 - **1.18.x** — Cache local de capas e músicas; sessão única por conta (Supabase); Media Session; app Android.
+
+## Limitações conhecidas
+- O login do Google (upload) não funciona dentro do app Android; o admin envia pelo Chrome.
+- Capas de playlist e preferências de aparência ficam só no aparelho.
+- O Drive tem limite de download por arquivo; o app baixa cada música uma vez por aparelho.
