@@ -926,8 +926,6 @@ html.dsk.lfs #ctr{overflow:hidden;position:relative}
 #svp.up{animation:slideUp .22s ease-out both}
 @keyframes slideUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 #cm{animation:none!important}
-.shd>button[data-a=chip],.shd>button[data-a=vall],.shd>button[data-a=ver]{display:none!important}
-.hs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;padding-bottom:6px}.hs>*{flex:none;scroll-snap-align:start}
 .scg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4px 0 18px}
 html.dsk .scg{grid-template-columns:repeat(4,minmax(0,1fr))}
 .scc{display:flex;align-items:center;gap:10px;height:56px;border-radius:8px;background:rgba(128,128,128,.18);overflow:hidden;text-align:left;color:var(--tx);position:relative;padding-right:8px}
@@ -959,7 +957,7 @@ html:not(.dsk) #hd .sbar{background:#fff;color:#000;border-radius:10px;height:50
 .srr .cv{width:48px;height:48px;border-radius:6px;flex:none}.srr .cv.round,.srr img.cv[src]:first-child{border-radius:6px}.srr .in b{display:block}.srr .in span{font-size:13px;color:var(--mu)}.srq{display:grid;place-items:center;background:rgba(128,128,128,.25)}
 .nxc,.stc{margin:14px 0;border-radius:12px;padding:14px;background:rgba(128,128,128,.16)}.nxc .top,.stc .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.nxc .top button{color:var(--ac);font-weight:700}
 .nxc .nx{padding:6px 0}.nxc .nx .cv{width:52px;height:52px;border-radius:6px}
-.stc .top b{display:flex;align-items:center;gap:6px}.stc .top svg,.trt svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2}.bt{font-style:normal;font-size:11px;font-weight:800;background:#1db954;color:#fff;border-radius:6px;padding:2px 6px}
+.stc .top b{display:flex;align-items:center;gap:6px}.stc .top svg,.trt svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2}
 .stb{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;margin:8px 0}.stb .cv{width:min(62vw,220px);height:auto;aspect-ratio:1;border-radius:50%}.sti b{display:block;font-size:15px}.sti span{font-size:13px;color:var(--mu)}
 .stf{display:flex;align-items:center;justify-content:space-between;gap:10px}.stf b{display:block;font-size:20px;font-weight:800}.stf span{font-size:13px;color:var(--mu)}
 .stx{padding:8px 16px;border:1px solid var(--mu);border-radius:999px;font-weight:700;color:var(--tx)}
@@ -993,3 +991,26 @@ html:not(.dsk) #np{background:linear-gradient(180deg,var(--npc,#3a1518) 0%,#1212
 #npm{position:fixed;left:0;right:0;top:0;z-index:90;display:none;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 10px) 14px 12px;background:var(--npc,#3a1518);color:#fff}#npm.on{display:flex}
 #npm .in{flex:1;min-width:0}#npm b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#npm span{font-size:12px;opacity:.7}#npm .pb{width:36px;height:36px;color:#fff;display:grid;place-items:center}#npm i{position:absolute;left:0;bottom:0;height:2px;background:#fff}
 .mqi{display:inline-block}.mqi.run{animation:mqs 7s ease-in-out 1}@keyframes mqs{0%,10%{transform:none}45%,60%{transform:translateX(calc(-1*var(--d,0px)))}95%,100%{transform:none}}
+.btb{font-style:normal;font-size:11px;font-weight:800;background:#1db954;color:#fff;border-radius:6px;padding:2px 6px}
+.nra .bp svg,.trs .bp svg{fill:#000!important;color:#000}.nra .bp,.trs .bp{background:#fff}
+html:not(.dsk) .shd>button[data-a=chip],html:not(.dsk) .shd>button[data-a=vall]{display:none!important}
+html.dsk .gridw{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:24px}.gridw .card{width:100%!important}
+.scg{margin-top:16px}html.dsk .scg{margin-top:24px}
+html:not(.dsk) #hd{padding-top:calc(max(env(safe-area-inset-top,0px),var(--sat,0px)) + 6px)}
+html:not(.dsk) #npm{padding-top:calc(max(env(safe-area-inset-top,0px),var(--sat,0px)) + 10px)}
+.nxc .top button{color:#fff!important}
+html:not(.dsk) .mnav .nb.on,html:not(.dsk) .mnav .nb.on:hover{background:var(--acg,var(--ac))!important;color:var(--act,#fff)!important}
+.mcard .pb{width:38px;height:38px}.mcard .mp .svb{margin:0 2px}
+html{-webkit-tap-highlight-color:transparent}button,[data-a],a{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}button,.card,.row{user-select:none;-webkit-user-select:none}
+.stb .stm{display:grid;gap:3px;width:min(62vw,220px);aspect-ratio:1;border-radius:16px;overflow:hidden;grid-template-columns:1fr 1fr}.stb .stm.n1{grid-template-columns:1fr}.stb .stm .cv{width:100%;height:100%;border-radius:0;aspect-ratio:auto}.stb .stm.n2 .cv,.stb .stm.n3 .cv:first-child{grid-row:span 1}
+.hbtns{display:inline-flex;gap:2px;margin-left:8px}.hbtns .ic{width:26px;height:26px;font-size:18px;line-height:1;border-radius:50%;display:grid;place-items:center;color:var(--tx)}.hbtns .ic:disabled{opacity:.3}.hbtns .ic:not(:disabled):hover{background:rgba(128,128,128,.25)}
+#tip{position:fixed;z-index:200;max-width:260px;padding:8px 12px;border-radius:8px;background:#282828;color:#fff;font-size:12.5px;font-weight:600;pointer-events:none;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.etabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}.etabs button{padding:8px 14px;border-radius:999px;background:rgba(128,128,128,.2);font-weight:700;color:var(--tx)}.etabs button.on{background:var(--ac);color:var(--act)}.etype{margin:0 0 10px}
+.erel:not([data-tab=info])>label,.erel:not([data-tab=info])>input,.erel:not([data-tab=info])>.ecv{display:none}
+.erel[data-tab=info] .etr,.erel[data-tab=info] h3{display:none}
+.erel[data-tab=faixas] :is(.rf,.rcr,.rl){display:none}.erel[data-tab=letras] :is(.ra,.rg,.rf,.rcr){display:none}.erel[data-tab=colab] :is(.rg,.rl){display:none}
+.erel:not([data-tab=faixas]) .etb{display:none}
+.mo{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:20px;line-height:1}
+.srcT{cursor:pointer;overflow:hidden;white-space:nowrap;flex:1;min-width:0}
+#side .sdh{display:flex;align-items:center;gap:6px}#side .sdh .ic svg{width:20px;height:20px}
+.abt:hover,[data-a=open][style*=round-image]:hover{filter:brightness(.88);cursor:pointer}
