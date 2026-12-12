@@ -18,24 +18,6 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 | `supabase-plays.sql` | Cria o contador de reproduções de todos os aparelhos (rodar uma vez) |
 | `.nojekyll` | Manda o GitHub Pages publicar os arquivos como estão |
 
-## Se o biblioteca.json sumir do Drive
-1. Abra drive.google.com/drive/trash, procure `biblioteca.json` e use **Restaurar**: o ID continua o mesmo e nada mais precisa mudar.
-2. Se foi apagado de vez, na conta do admin vá em Conta → Google Drive → **Restaurar biblioteca** (usa a cópia automática deste aparelho ou um arquivo baixado antes). Depois copie o novo `catalogId` mostrado na tela para o seu `config.js`.
-3. Dica: de vez em quando use **Baixar backup** e guarde o arquivo.
-
-## Como publicar (GitHub Pages)
-1. Baixe o `sonar-github.zip` e **extraia** (o GitHub não abre zip).
-2. No repositório, use **Add file → Upload files** e arraste **os arquivos de dentro da pasta** (não a pasta `sonar-github`), incluindo `404.html` e a pasta `assets`.
-3. Se você já tem um `config.js` com as suas chaves, **não substitua** pelo do zip.
-4. **Commit changes**, espere 1 a 2 minutos e abra o site com **Ctrl+F5**.
-5. Confira a versão em Configurações. Se aparecer a antiga, limpe o cache (no app Android: Configurações do Android → Apps → Sonar → Armazenamento → Limpar cache).
-
-## Configuração
-- **Dispositivos (Supabase):** rode `supabase-dispositivos.sql` no SQL Editor. O app lista os outros aparelhos logados na conta, deixa um controlar o outro e limita a 3 por vez (o 4º desconecta o mais antigo, se você confirmar).
-- **Google Drive:** guarda músicas, capas e fotos. Só o admin envia. Siga os passos em Conta → Google Drive e cole `catalogId` e `folderId` no `config.js`.
-- **Supabase (grátis):** usado para sessão única por conta e para contar reproduções de todos os aparelhos. Coloque `supaUrl` e `supaKey` (chave publishable/anon, nunca a service_role) no `config.js` e rode os dois arquivos `.sql`.
-- **Gêneros:** por padrão aparecem os gêneros que você digitar no upload. Para fixar uma lista, adicione `generos:['Trap','Sertanejo',...]` no `config.js`.
-
 ## O que o app tem hoje
 - **Início, Buscar, Descubra, Biblioteca, Seguindo.** Descubra traz SonarTapes, recomendados, "Parecido com…", Tops (10, 20, 50 e 100), artistas e gêneros. Toda prateleira que passa da tela ganha **Ver tudo**.
 - **SonarTapes:** mixes gerados pelo app (de um artista, de artistas parceiros, mais tocadas…) com 2h40 a 3h30 de música e capa com as fotos dos artistas. "Sortear de novo" cria outra.
@@ -50,12 +32,6 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 - **Admin:** upload com gênero, copyright e data por álbum; painel de edição por faixa (título, artistas, gênero, participações, créditos, letra) e **Excluir álbum**.
 - **Aparência:** Grafite, Preto OLED, Branco e Custom (duas cores de gradiente), botão de gradiente da cor de destaque e tamanho de cada painel no PC.
 - **Notificações:** músicas novas e álbuns de quem você segue (sino e aviso do aparelho). Sem e-mail.
-
-## Endereços das páginas
-`/inicio` · `/buscar` · `/seguindo` · `/biblioteca` · `/biblioteca/nome-da-playlist` · `/descubra` · `/descubra/recs` · `/top-10` · `/top-50` · `/artistas/nome` · `/album/nome` · `/generos/nome` · `/conta` · `/conta/configuracoes/aparencia`
-
-## App Android (`sonar-android`)
-Projeto Kotlin que abre o site e liga notificação de mídia, Bluetooth e notificações de novidades. Compile no Android Studio (instruções em `LEIA-ME.md`). Refaça o APK sempre que a pasta mudar. O aviso de novidades chega com o app aberto ou em segundo plano; com o app fechado não chega, porque isso exigiria um servidor de notificações.
 
 ## Histórico das mudanças principais
 - **1.27.6** — Correções: botão de play dos destaques, prateleiras sem corte na esquerda (PC volta ao Shift + rolagem e ganha "Mostrar tudo"), cor antiga do Seguir, ver perfil ao clicar na foto do artista, letra em tela cheia com a página rolada, início mais abaixo, painel Tocando agora do PC no formato do Spotify (sem recarregar sozinho), player de cima só no tela cheia, barra de navegação seguindo a cor de destaque, "Abrir fila" branco, bolinha da SongTree com foto dos participantes. Novidades: vários destaques no início, voltar e avançar no PC, dicas ao passar o mouse, menu ⋯ do álbum, busca que aceita acento, abreviação e erro de digitação, colaboradores contam nas discografias e mais ouvidas, reproduções da SongTree usam o total do Supabase, ícone de caixa de som no lugar do Bluetooth, playlists na nuvem, e upload e edição de álbum em abas (Informações, Faixas, Letras, Artistas e colaboradores).
@@ -73,8 +49,3 @@ Projeto Kotlin que abre o site e liga notificação de mídia, Bluetooth e notif
 - **1.20.x** — Novo desktop (barra lateral, painel Tocando agora, colunas ajustáveis, tamanho por painel); fila; gêneros; URLs por página; painel de edição do álbum.
 - **1.19.x** — Novo visual do início e do perfil do artista; fundos Grafite, OLED, Branco, Gradiente e Custom.
 - **1.18.x** — Cache local de capas e músicas; sessão única por conta (Supabase); Media Session; app Android.
-
-## Limitações conhecidas
-- O login do Google (upload) não funciona dentro do app Android; o admin envia pelo Chrome.
-- Capas de playlist e preferências de aparência ficam só no aparelho.
-- O Drive tem limite de download por arquivo; o app baixa cada música uma vez por aparelho.
