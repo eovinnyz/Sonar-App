@@ -1072,3 +1072,11 @@ html.app:not(.dsk) body::before{height:calc(var(--st) + 12px)!important}
 html:not(.dsk) #bar{padding-left:18px!important;padding-right:18px!important;transition:padding-bottom .25s ease}
 html:not(.dsk):not(.hp) #bar{padding-bottom:max(0px,calc(var(--sb) - 4px))!important}
 html:not(.dsk) .mnav{height:61px}
+/* 1.27.7.5: barra de cima do player como antes, navegação fixa, player de tela cheia mais baixo com barra desfocada */
+#npm{background:color-mix(in srgb,var(--ac) 30%,#0e0e12)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}#npm i{background:var(--ac)!important}
+html:not(.dsk):not(.hp) #bar{padding-bottom:calc(var(--sb) + 8px)!important}
+html:not(.dsk) #bar{transition:none!important}
+html:not(.dsk) #bar.bout>*,html:not(.dsk) #bar.bin>*,html:not(.dsk) #bar.bin>*:nth-child(n){transform:none!important;opacity:1!important;animation:none!important;transition:none!important}
+html:not(.dsk) #bar.mpin .mp{animation:none!important}
+html.app .npfs{padding-top:calc(var(--st) + 14px)!important}
+html.app #np::before{content:'';position:sticky;top:0;display:block;height:calc(var(--st) + 12px);margin-bottom:calc(-1*(var(--st) + 12px));background:color-mix(in srgb,var(--npc,#2a1a22) 50%,transparent);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);z-index:6;pointer-events:none}
