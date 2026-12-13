@@ -1043,7 +1043,7 @@ html.dsk .scg{margin-top:38px}html:not(.dsk) .scg{margin-top:22px}
 html:not(.dsk) #app{padding-top:var(--st)}
 html:not(.dsk) #hd{padding-top:10px!important;top:var(--st)}
 html:not(.dsk) .mhero{padding-top:10px!important}
-html:not(.dsk) body::before{content:'';position:fixed;top:0;left:0;right:0;height:var(--st);background:var(--bg);z-index:60;pointer-events:none}
+html.app:not(.dsk) body::before{content:'';position:fixed;top:0;left:0;right:0;height:var(--st);background:var(--bg);z-index:60;pointer-events:none}
 body.npo::before{display:none!important}
 html:not(.dsk) :is(#cf,#pf,#acc){padding-top:var(--st)!important}
 .npfs{height:94dvh!important;min-height:0!important;padding:calc(var(--st) + 4px) 0 0!important;justify-content:flex-start!important}
