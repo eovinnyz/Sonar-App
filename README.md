@@ -1,4 +1,4 @@
-# Sonar — versão 1.27.7.3
+# Sonar — versão 1.27.7.4
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular), pode ser instalado como app (PWA) e tem uma versão Android em `sonar-android`.
 
@@ -58,6 +58,7 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 Projeto Kotlin que abre o site e liga notificação de mídia, Bluetooth e notificações de novidades. Compile no Android Studio (instruções em `LEIA-ME.md`). Refaça o APK sempre que a pasta mudar. O aviso de novidades chega com o app aberto ou em segundo plano; com o app fechado não chega, porque isso exigiria um servidor de notificações.
 
 ## Histórico das mudanças principais
+- **1.27.7.4** — No app do Android o conteúdo começa na mesma altura dos outros apps (Spotify); barra do player de cima segue o fundo desfocado da capa; botões de embaralhar, anterior, próxima e repetir maiores e com o desenho do Spotify; barra de navegação com a largura do Instagram e que desce um pouco quando nada está tocando, voltando ao lugar quando o mini player aparece.
 - **1.27.7.3** — A faixa do topo (e o espaço extra do relógio) agora só existe no app do Android. No site, no Chrome do celular e no PC nada muda.
 - **1.27.7.2** — O app do Android (APK) agora também começa abaixo do relógio: a correção vale mesmo sem recompilar o APK, porque o app carrega o site. No APK novo, a altura exata da barra de status vem do próprio Android.
 - **1.27.7.1** — Nada mais passa por trás do relógio no celular (início, configurações, SongTree, player e letra começam abaixo da barra de status); player em tela cheia com as proporções do Spotify (capa grande, controles e botões no mesmo desenho); botão de salvar fica na cor de destaque quando a música está numa playlist; player de cima segue a cor de destaque; capa das SonarTapes com cantos arredondados e fotos inteiras; o teclado não esconde mais o "Salvar em" ao nomear uma playlist.

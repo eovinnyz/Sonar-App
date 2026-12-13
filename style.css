@@ -1060,3 +1060,15 @@ html:not(.dsk) :is(#cf,#pf,#acc){padding-top:var(--st)!important}
 #npm{background:color-mix(in srgb,var(--ac) 30%,#0e0e12)!important}#npm i{background:var(--ac)!important}
 .thero{border-radius:18px!important;isolation:isolate}.thero .tl{left:2%}.thero .tr{right:2%}
 html:not(.dsk) #sh{padding-bottom:var(--kb,0px)}html:not(.dsk) .sheetm{bottom:var(--kb,0px)}
+/* 1.27.7.4: alturas iguais às dos outros apps, barra e botões */
+html.app:not(.dsk) body::before{height:calc(var(--st) + 12px)!important}
+#npm{background:color-mix(in srgb,var(--npc,#3a1518) 72%,transparent)!important;-webkit-backdrop-filter:blur(22px) saturate(140%);backdrop-filter:blur(22px) saturate(140%)}
+#npm i{background:#fff!important}
+.npb>button:not(.big){width:52px;height:52px;display:grid;place-items:center}
+.npb>button:not(.big) svg{width:32px;height:32px}
+.npb>button[data-a=prev] svg,.npb>button[data-a=next] svg{width:36px;height:36px;fill:currentColor}
+.npb>button[data-a=shufq] svg,.npb>button[data-a=rep] svg{width:30px;height:30px}
+.npb .big svg{width:34px;height:34px}
+html:not(.dsk) #bar{padding-left:18px!important;padding-right:18px!important;transition:padding-bottom .25s ease}
+html:not(.dsk):not(.hp) #bar{padding-bottom:max(0px,calc(var(--sb) - 4px))!important}
+html:not(.dsk) .mnav{height:61px}
