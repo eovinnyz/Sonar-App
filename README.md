@@ -18,26 +18,6 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 | `supabase-plays.sql` | Cria o contador de reproduções de todos os aparelhos (rodar uma vez) |
 | `.nojekyll` | Manda o GitHub Pages publicar os arquivos como estão |
 
-## Se o biblioteca.json sumir do Drive
-1. Abra drive.google.com/drive/trash, procure `biblioteca.json` e use **Restaurar**: o ID continua o mesmo e nada mais precisa mudar.
-2. Se foi apagado de vez, na conta do admin vá em Conta → Google Drive → **Restaurar biblioteca** (usa a cópia automática deste aparelho ou um arquivo baixado antes). Depois copie o novo `catalogId` mostrado na tela para o seu `config.js`.
-3. Dica: de vez em quando use **Baixar backup** e guarde o arquivo.
-
-## O que o app tem hoje
-- **Início, Buscar, Descubra, Biblioteca, Seguindo.** Descubra traz SonarTapes, recomendados, "Parecido com…", Tops (10, 20, 50 e 100), artistas e gêneros. Toda prateleira que passa da tela ganha **Ver tudo**.
-- **SonarTapes:** mixes gerados pelo app (de um artista, de artistas parceiros, mais tocadas…) com 2h40 a 3h30 de música e capa com as fotos dos artistas. "Sortear de novo" cria outra.
-- **Páginas de álbum, playlist, Top, SonarTape e gênero** em tela cheia no celular e no painel do meio no PC, com "Mais de…" e "Você também pode gostar".
-- **Álbum:** sem capa nas faixas, data de lançamento editável, © e ℗ seguindo essa data, créditos por faixa (artista principal, participações e créditos extras).
-- **Vários artistas principais** por faixa, separados por vírgula; cada um abre o perfil.
-- **Player:** aleatório (liga/desliga), repetir (desligado, tudo ou uma faixa), fila (botão direito ou menu da música), transição gradual de 0 a 12 s, reprodução sem pausas, Automix, Autoplay, áudio mono, tela cheia, letra sincronizada, Media Session (notificação, tela de bloqueio e Bluetooth).
-- **Menu da música:** compartilhar, adicionar à playlist, remover desta playlist, tenho/não tenho interesse, adicionar à fila, tocar a seguir, abrir a fila, ir para o álbum ou artista (e, para o admin, editar, trocar capa e remover).
-- **Interesses:** "Não tenho interesse" tira o gênero daquela faixa das recomendações, das SonarTapes e do Autoplay; "Tenho interesse" passa a priorizar. Tudo pode ser desfeito na página Seguindo, em "Seus interesses".
-- **Favoritos:** é uma playlist como as outras; para guardar uma faixa use **Adicionar à playlist**. O **✓ verde** ao lado dos três pontos mostra que a faixa já está em favoritos ou em alguma playlist. Tocar nele abre a lista de playlists para tirar ou salvar em outra.
-- **Playlists:** capa própria salva só no aparelho de cada pessoa.
-- **Admin:** upload com gênero, copyright e data por álbum; painel de edição por faixa (título, artistas, gênero, participações, créditos, letra) e **Excluir álbum**.
-- **Aparência:** Grafite, Preto OLED, Branco e Custom (duas cores de gradiente), botão de gradiente da cor de destaque e tamanho de cada painel no PC.
-- **Notificações:** músicas novas e álbuns de quem você segue (sino e aviso do aparelho). Sem e-mail.
-
 ## Histórico das mudanças principais
 - **1.27.7.4** — No app do Android o conteúdo começa na mesma altura dos outros apps (Spotify); barra do player de cima segue o fundo desfocado da capa; botões de embaralhar, anterior, próxima e repetir maiores e com o desenho do Spotify; barra de navegação com a largura do Instagram e que desce um pouco quando nada está tocando, voltando ao lugar quando o mini player aparece.
 - **1.27.7.3** — A faixa do topo (e o espaço extra do relógio) agora só existe no app do Android. No site, no Chrome do celular e no PC nada muda.
