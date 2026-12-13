@@ -1039,3 +1039,24 @@ html:not(.dsk) #hd{padding-top:calc(var(--st) + 10px)}html:not(.dsk) .mhero{padd
 #bar .lz .svl{margin-left:6px;flex:none}#bar .lz .svl.sv{color:var(--ac)}
 .mo svg{width:22px;height:22px;fill:currentColor}
 html.dsk .scg{margin-top:38px}html:not(.dsk) .scg{margin-top:22px}
+/* 1.27.7.1: topo seguro, player em tela cheia e cores */
+html:not(.dsk) #app{padding-top:var(--st)}
+html:not(.dsk) #hd{padding-top:10px!important;top:var(--st)}
+html:not(.dsk) .mhero{padding-top:10px!important}
+html:not(.dsk) body::before{content:'';position:fixed;top:0;left:0;right:0;height:var(--st);background:var(--bg);z-index:60;pointer-events:none}
+body.npo::before{display:none!important}
+html:not(.dsk) :is(#cf,#pf,#acc){padding-top:var(--st)!important}
+.npfs{height:94dvh!important;min-height:0!important;padding:calc(var(--st) + 4px) 0 0!important;justify-content:flex-start!important}
+.npfs .nph{margin-bottom:3dvh}
+.npfs .npc{width:min(87.2vw,40dvh)!important;margin:0 auto!important;align-self:center!important}
+.npfs .npc .cv{width:100%!important;height:auto!important;aspect-ratio:1;border-radius:8px}
+.npfs .npt{margin-top:4.5dvh}.npfs #nsk{margin-top:1.8dvh}.npfs .npb{margin-top:1.2dvh}.npfs .npx2{margin-top:auto;padding-bottom:1.5dvh}
+.npb .big{width:min(17vw,72px)!important;height:min(17vw,72px)!important}
+.npb [data-a=shufq][style*="--ac"],.npb [data-a=rep][style*="--ac"]{position:relative}
+.npb [data-a=shufq][style*="--ac"]::after,.npb [data-a=rep][style*="--ac"]::after{content:'';position:absolute;left:50%;bottom:-2px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--ac)}
+#np .big2{width:46px;height:46px;border-radius:50%;background:transparent}
+#np .big2.sv,.svb.sv,.mcard .svb.sv,#npm .svb.sv{background:var(--acg,var(--ac))!important;color:var(--act,#fff)!important}
+#np .big2.sv svg,.svb.sv svg{color:var(--act,#fff);fill:currentColor}
+#npm{background:color-mix(in srgb,var(--ac) 30%,#0e0e12)!important}#npm i{background:var(--ac)!important}
+.thero{border-radius:18px!important;isolation:isolate}.thero .tl{left:2%}.thero .tr{right:2%}
+html:not(.dsk) #sh{padding-bottom:var(--kb,0px)}html:not(.dsk) .sheetm{bottom:var(--kb,0px)}
