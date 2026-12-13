@@ -2,22 +2,6 @@
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular), pode ser instalado como app (PWA) e tem uma versão Android em `sonar-android`.
 
-## Arquivos desta pasta
-| Arquivo | Para que serve |
-|---|---|
-| `index.html` | Estrutura da página. Os links de `style.css` e `script.js` levam `?v=versão` para o navegador não usar arquivo antigo |
-| `style.css` | Todo o visual |
-| `script.js` | Toda a lógica do app |
-| `config.exemplo.js` | Modelo em branco. **O `config.js` do seu repositório não vem no zip e nunca deve ser sobrescrito**: ele guarda os IDs do Drive e as chaves do Supabase. Só use o modelo na primeira instalação, renomeando para `config.js` |
-| `404.html` | Faz os endereços por página funcionarem no GitHub Pages (`/seguindo`, `/artistas/nome`…) |
-| `sw.js`, `manifest.webmanifest` | Instalação como app (PWA) |
-| `assets/` | Logo e ícones |
-| `supabase-perfis.sql` | **Rodar uma vez no Supabase.** Guarda as playlists e o perfil de cada conta na nuvem, para aparecerem em todos os aparelhos |
-| `supabase-dispositivos.sql` | **Rodar uma vez no Supabase.** Cria as tabelas `devices` e `dcmd`: limite de 3 dispositivos por conta e o "Ouça em outro dispositivo". Sem ele não há limite nem controle entre aparelhos |
-| `supabase-sessoes.sql` | Antigo (sessão única). Não é mais usado a partir da 1.25.0 |
-| `supabase-plays.sql` | Cria o contador de reproduções de todos os aparelhos (rodar uma vez) |
-| `.nojekyll` | Manda o GitHub Pages publicar os arquivos como estão |
-
 ## Histórico das mudanças principais
 - **1.27.7.4** — No app do Android o conteúdo começa na mesma altura dos outros apps (Spotify); barra do player de cima segue o fundo desfocado da capa; botões de embaralhar, anterior, próxima e repetir maiores e com o desenho do Spotify; barra de navegação com a largura do Instagram e que desce um pouco quando nada está tocando, voltando ao lugar quando o mini player aparece.
 - **1.27.7.3** — A faixa do topo (e o espaço extra do relógio) agora só existe no app do Android. No site, no Chrome do celular e no PC nada muda.
