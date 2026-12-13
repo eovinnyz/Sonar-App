@@ -1080,3 +1080,7 @@ html:not(.dsk) #bar.bout>*,html:not(.dsk) #bar.bin>*,html:not(.dsk) #bar.bin>*:n
 html:not(.dsk) #bar.mpin .mp{animation:none!important}
 html.app .npfs{padding-top:calc(var(--st) + 14px)!important}
 html.app #np::before{content:'';position:sticky;top:0;display:block;height:calc(var(--st) + 12px);margin-bottom:calc(-1*(var(--st) + 12px));background:color-mix(in srgb,var(--npc,#2a1a22) 50%,transparent);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);z-index:6;pointer-events:none}
+/* 1.27.7.6: alça da gaveta desce até o cabeçalho; Próximas aparece um pouco embaixo */
+html.app #np::before{content:none!important;display:none!important}
+#np .grab{position:absolute!important;left:50%;transform:translateX(-50%);top:calc(var(--st) + 6px);margin:0!important;z-index:7}
+.npfs{height:86dvh!important}
