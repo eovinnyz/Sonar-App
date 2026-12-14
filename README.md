@@ -2,61 +2,6 @@
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular), pode ser instalado como app (PWA) e tem uma versão Android em `sonar-android`.
 
-## Arquivos desta pasta
-| Arquivo | Para que serve |
-|---|---|
-| `index.html` | Estrutura da página. Os links de `style.css` e `script.js` levam `?v=versão` para o navegador não usar arquivo antigo |
-| `style.css` | Todo o visual |
-| `script.js` | Toda a lógica do app |
-| `config.exemplo.js` | Modelo em branco. **O `config.js` do seu repositório não vem no zip e nunca deve ser sobrescrito**: ele guarda os IDs do Drive e as chaves do Supabase. Só use o modelo na primeira instalação, renomeando para `config.js` |
-| `404.html` | Faz os endereços por página funcionarem no GitHub Pages (`/seguindo`, `/artistas/nome`…) |
-| `sw.js`, `manifest.webmanifest` | Instalação como app (PWA) |
-| `assets/` | Logo e ícones |
-| `supabase-perfis.sql` | **Rodar uma vez no Supabase.** Guarda as playlists e o perfil de cada conta na nuvem, para aparecerem em todos os aparelhos |
-| `supabase-dispositivos.sql` | **Rodar uma vez no Supabase.** Cria as tabelas `devices` e `dcmd`: limite de 3 dispositivos por conta e o "Ouça em outro dispositivo". Sem ele não há limite nem controle entre aparelhos |
-| `supabase-sessoes.sql` | Antigo (sessão única). Não é mais usado a partir da 1.25.0 |
-| `supabase-plays.sql` | Cria o contador de reproduções de todos os aparelhos (rodar uma vez) |
-| `.nojekyll` | Manda o GitHub Pages publicar os arquivos como estão |
-
-## Se o biblioteca.json sumir do Drive
-1. Abra drive.google.com/drive/trash, procure `biblioteca.json` e use **Restaurar**: o ID continua o mesmo e nada mais precisa mudar.
-2. Se foi apagado de vez, na conta do admin vá em Conta → Google Drive → **Restaurar biblioteca** (usa a cópia automática deste aparelho ou um arquivo baixado antes). Depois copie o novo `catalogId` mostrado na tela para o seu `config.js`.
-3. Dica: de vez em quando use **Baixar backup** e guarde o arquivo.
-
-## Como publicar (GitHub Pages)
-1. Baixe o `sonar-github.zip` e **extraia** (o GitHub não abre zip).
-2. No repositório, use **Add file → Upload files** e arraste **os arquivos de dentro da pasta** (não a pasta `sonar-github`), incluindo `404.html` e a pasta `assets`.
-3. Se você já tem um `config.js` com as suas chaves, **não substitua** pelo do zip.
-4. **Commit changes**, espere 1 a 2 minutos e abra o site com **Ctrl+F5**.
-5. Confira a versão em Configurações. Se aparecer a antiga, limpe o cache (no app Android: Configurações do Android → Apps → Sonar → Armazenamento → Limpar cache).
-
-## Configuração
-- **Dispositivos (Supabase):** rode `supabase-dispositivos.sql` no SQL Editor. O app lista os outros aparelhos logados na conta, deixa um controlar o outro e limita a 3 por vez (o 4º desconecta o mais antigo, se você confirmar).
-- **Google Drive:** guarda músicas, capas e fotos. Só o admin envia. Siga os passos em Conta → Google Drive e cole `catalogId` e `folderId` no `config.js`.
-- **Supabase (grátis):** usado para sessão única por conta e para contar reproduções de todos os aparelhos. Coloque `supaUrl` e `supaKey` (chave publishable/anon, nunca a service_role) no `config.js` e rode os dois arquivos `.sql`.
-- **Gêneros:** por padrão aparecem os gêneros que você digitar no upload. Para fixar uma lista, adicione `generos:['Trap','Sertanejo',...]` no `config.js`.
-
-## O que o app tem hoje
-- **Início, Buscar, Descubra, Biblioteca, Seguindo.** Descubra traz SonarTapes, recomendados, "Parecido com…", Tops (10, 20, 50 e 100), artistas e gêneros. Toda prateleira que passa da tela ganha **Ver tudo**.
-- **SonarTapes:** mixes gerados pelo app (de um artista, de artistas parceiros, mais tocadas…) com 2h40 a 3h30 de música e capa com as fotos dos artistas. "Sortear de novo" cria outra.
-- **Páginas de álbum, playlist, Top, SonarTape e gênero** em tela cheia no celular e no painel do meio no PC, com "Mais de…" e "Você também pode gostar".
-- **Álbum:** sem capa nas faixas, data de lançamento editável, © e ℗ seguindo essa data, créditos por faixa (artista principal, participações e créditos extras).
-- **Vários artistas principais** por faixa, separados por vírgula; cada um abre o perfil.
-- **Player:** aleatório (liga/desliga), repetir (desligado, tudo ou uma faixa), fila (botão direito ou menu da música), transição gradual de 0 a 12 s, reprodução sem pausas, Automix, Autoplay, áudio mono, tela cheia, letra sincronizada, Media Session (notificação, tela de bloqueio e Bluetooth).
-- **Menu da música:** compartilhar, adicionar à playlist, remover desta playlist, tenho/não tenho interesse, adicionar à fila, tocar a seguir, abrir a fila, ir para o álbum ou artista (e, para o admin, editar, trocar capa e remover).
-- **Interesses:** "Não tenho interesse" tira o gênero daquela faixa das recomendações, das SonarTapes e do Autoplay; "Tenho interesse" passa a priorizar. Tudo pode ser desfeito na página Seguindo, em "Seus interesses".
-- **Favoritos:** é uma playlist como as outras; para guardar uma faixa use **Adicionar à playlist**. O **✓ verde** ao lado dos três pontos mostra que a faixa já está em favoritos ou em alguma playlist. Tocar nele abre a lista de playlists para tirar ou salvar em outra.
-- **Playlists:** capa própria salva só no aparelho de cada pessoa.
-- **Admin:** upload com gênero, copyright e data por álbum; painel de edição por faixa (título, artistas, gênero, participações, créditos, letra) e **Excluir álbum**.
-- **Aparência:** Grafite, Preto OLED, Branco e Custom (duas cores de gradiente), botão de gradiente da cor de destaque e tamanho de cada painel no PC.
-- **Notificações:** músicas novas e álbuns de quem você segue (sino e aviso do aparelho). Sem e-mail.
-
-## Endereços das páginas
-`/inicio` · `/buscar` · `/seguindo` · `/biblioteca` · `/biblioteca/nome-da-playlist` · `/descubra` · `/descubra/recs` · `/top-10` · `/top-50` · `/artistas/nome` · `/album/nome` · `/generos/nome` · `/conta` · `/conta/configuracoes/aparencia`
-
-## App Android (`sonar-android`)
-Projeto Kotlin que abre o site e liga notificação de mídia, Bluetooth e notificações de novidades. Compile no Android Studio (instruções em `LEIA-ME.md`). Refaça o APK sempre que a pasta mudar. O aviso de novidades chega com o app aberto ou em segundo plano; com o app fechado não chega, porque isso exigiria um servidor de notificações.
-
 ## Histórico das mudanças principais
 - **1.27.7.7** — No app do Android a barra de navegação sobe para a posição boa (acima da barra de gestos) e continua fixa; o vão entre o mini player e a barra ficou menor.
 - **1.27.7.6** — A faixa desfocada do topo do player em tela cheia saiu. A alça da gaveta desceu até a altura do "Tocando do álbum", então nada fica no topo. O cartão "Próximas" aparece um pouco embaixo da tela, sem vão vazio. A barra de navegação do celular fica sempre na mesma posição, com ou sem música.
@@ -81,8 +26,10 @@ Projeto Kotlin que abre o site e liga notificação de mídia, Bluetooth e notif
 - **1.20.x** — Novo desktop (barra lateral, painel Tocando agora, colunas ajustáveis, tamanho por painel); fila; gêneros; URLs por página; painel de edição do álbum.
 - **1.19.x** — Novo visual do início e do perfil do artista; fundos Grafite, OLED, Branco, Gradiente e Custom.
 - **1.18.x** — Cache local de capas e músicas; sessão única por conta (Supabase); Media Session; app Android.
-
-## Limitações conhecidas
-- O login do Google (upload) não funciona dentro do app Android; o admin envia pelo Chrome.
-- Capas de playlist e preferências de aparência ficam só no aparelho.
-- O Drive tem limite de download por arquivo; o app baixa cada música uma vez por aparelho.
+- **1.17.x** — Conexão com o Google Drive e o GitHub Pages. Funçao tipo um "banco de dados".
+- **1.16.x** — Tela de login simples só com nome de usuário, nova abertura do celular e arquivos separados para o GitHub (index.html, style.css, script.js, assets) para ligar ao Drive mais tarde.
+- **1.15.x** — Versão final do protótipo web, SonarTapes adicionadas, logo nova no topo, relógio pequeno na lateral do PC, barras de rolagem no tema.
+- **1.14.x** — Animações em todas as interações e a versão 1.14.9 testada.
+- **1.12.x** a **1.13.x** — Configurações dentro da central de contas (menu com Adicionar conta, Cápsula sonora, Recentes, Atualizações, Mensagens e Configurações organizadas por categoria), várias contas no mesmo aparelho, versão do app atualizada a cada mudança e título da aba do navegador mostrando a página atual.
+- **1.1.x** a **1.11.x** — Evolução da identidade visual e consolidação do nome Sonar, criação da logo oficial com S roxo e ondas sonoras, implementação de layouts para PC e celular, reformulação completa da interface, barra de navegação inferior com efeito de vidro, player musical persistente, melhorias na reprodução de músicas, organização de álbuns e lançamentos, sistema de ordenação de faixas, exibição de letras e informações dos artistas, criação da aba Upload para lançamentos musicais, suporte a Single EP Álbum e Mixtape, gerenciamento de capas e participações, criação de perfis de artistas, selo de verificação Verificado pelo Sonar, sistema de seguir artistas, músicas mais ouvidas e lançamentos, recomendações de artistas, criação do SonarTapes com rádios e misturas automáticas, configurações de reprodução, equalizador e normalização de volume, temas claro e escuro, personalização de cores, opção Modo desktop, tela de abertura animada com a logo, sistema de contas e permissões, acesso de ouvintes para os demais usuários, planejamento de autenticação e armazenamento em nuvem, escolha do Supabase para banco de dados e armazenamento de músicas.
+- **0.0.1** a **1.0.x** — Criação de um aplicativo próprio inspirado no Spotify, Deezer etc, voltado para músicas autorais e músicas da era dos amigos, organização de músicas por álbuns e artistas, possibilidade de adicionar músicas manualmente, criação automática de biblioteca musical a partir dos arquivos da galeria do celular, desenvolvimento de uma página inicial focada nos lançamentos recentes dos amigos, atualização em tempo real dos novos lançamentos na página inicial, criação de abas de álbuns organizados por artista, personalização de capas de músicas e álbuns, manutenção da página original e criação de uma segunda página inicial, classificação automática de lançamentos por quantidade de faixas (Single 1-3, EP 4, Álbum 5-12, Mixtape 13+), criação de perfis editáveis para artistas com nome, foto, descrição e selo de verificação, desenvolvimento de uma tela "Tocando Agora", exibição de letras em tempo real, seção Sobre o artista, identificação de artista principal e participações (feat), criação de uma etapa de confirmação ao adicionar músicas para escolher entre Single ou Álbum e definir a capa, planejamento de conversão do aplicativo para APK Android, preparação de uma versão de testes para compartilhamento com os amigos, planejamento de sistema de contas com permissões administrativas exclusivas para o criador e acesso de reprodução para os demais usuários.
