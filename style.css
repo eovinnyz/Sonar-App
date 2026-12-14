@@ -1084,3 +1084,7 @@ html.app #np::before{content:'';position:sticky;top:0;display:block;height:calc(
 html.app #np::before{content:none!important;display:none!important}
 #np .grab{position:absolute!important;left:50%;transform:translateX(-50%);top:calc(var(--st) + 6px);margin:0!important;z-index:7}
 .npfs{height:86dvh!important}
+/* 1.27.7.7: barra de navegação do app mais alta, igual à posição boa de antes, e menos vão até o mini player */
+html.app:not(.dsk) #bar,html.app:not(.dsk):not(.hp) #bar{padding-bottom:calc(max(var(--sb),16px) + 10px)!important;gap:6px!important}
+html.app:not(.dsk) #mn{padding-bottom:calc(168px + max(var(--sb),16px))!important}
+html.app:not(.dsk):not(.hp) #mn{padding-bottom:calc(112px + max(var(--sb),16px))!important}

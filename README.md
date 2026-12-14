@@ -1,4 +1,4 @@
-# Sonar — versão 1.27.7.6
+# Sonar — versão 1.27.7.7
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular), pode ser instalado como app (PWA) e tem uma versão Android em `sonar-android`.
 
@@ -58,6 +58,7 @@ Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador
 Projeto Kotlin que abre o site e liga notificação de mídia, Bluetooth e notificações de novidades. Compile no Android Studio (instruções em `LEIA-ME.md`). Refaça o APK sempre que a pasta mudar. O aviso de novidades chega com o app aberto ou em segundo plano; com o app fechado não chega, porque isso exigiria um servidor de notificações.
 
 ## Histórico das mudanças principais
+- **1.27.7.7** — No app do Android a barra de navegação sobe para a posição boa (acima da barra de gestos) e continua fixa; o vão entre o mini player e a barra ficou menor.
 - **1.27.7.6** — A faixa desfocada do topo do player em tela cheia saiu. A alça da gaveta desceu até a altura do "Tocando do álbum", então nada fica no topo. O cartão "Próximas" aparece um pouco embaixo da tela, sem vão vazio. A barra de navegação do celular fica sempre na mesma posição, com ou sem música.
 - **1.27.7.5** — A barra de cima do player (ao descer a tela cheia) voltou ao visual de antes. A barra de navegação do celular ficou fixa: acabaram as animações que a faziam descer ou subir ao aparecer o mini player. O player em tela cheia começa um pouco mais abaixo, com uma faixa desfocada no topo (cor da capa) para o conteúdo não passar por trás do relógio.
 - **1.27.7.4** — No app do Android o conteúdo começa na mesma altura dos outros apps (Spotify); barra do player de cima segue o fundo desfocado da capa; botões de embaralhar, anterior, próxima e repetir maiores e com o desenho do Spotify; barra de navegação com a largura do Instagram e que desce um pouco quando nada está tocando, voltando ao lugar quando o mini player aparece.
