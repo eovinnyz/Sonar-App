@@ -1109,3 +1109,11 @@ html.app:not(.dsk):not(.hp) #mn{padding-bottom:calc(112px + max(var(--sb),16px))
 html.dtb #tbar{display:flex;position:fixed;top:0;left:0;right:0;height:44px;align-items:center;gap:10px;padding:0 150px 0 14px;background:var(--bg);-webkit-app-region:drag;z-index:70}
 html.dtb #tbar button{-webkit-app-region:no-drag}html.dtb #tbar .tbl{height:26px}html.dtb #tbar .tbw{height:16px}html.dtb #tbar .hbtns{margin-left:18px;gap:8px}
 html.dtb #lnav .lbrand{display:none}html.dtb.dsk #app{padding-top:48px!important}html.dtb .rz{top:48px!important}html.dtb :is(#cf,#pf,#acc){top:52px!important}
+/* 1.28.2 */
+.rct2 .ric{background:none!important;color:var(--mu)!important}.rct2 .ric:hover{color:var(--tx)!important;background:rgba(128,128,128,.2)!important}.rct2 .ric svg{fill:currentColor!important;color:inherit}
+.avs{margin-right:0!important}.avs+*{margin-left:6px!important}.more3 b{padding:2px 9px;border-radius:999px;background:rgba(128,128,128,.28)}
+.mcard .mp{gap:0!important}.mcard .svb{margin:0!important}.mcard .pb{width:42px!important}
+.rsl2{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mu);margin:4px 0 10px}
+.erel:not([data-tab=info]) :is(.apk[data-alb],.rsl2){display:none}
+html:not(.dsk) #sh.kbd{align-items:flex-start!important;padding-bottom:0!important}html:not(.dsk) #sh.kbd .shc{margin-top:calc(var(--st) + 40px);max-height:46vh;border-radius:22px}
+html:not(.dsk) #svp.sheetm.kbd{top:calc(var(--st) + 40px)!important;bottom:auto!important;max-height:46vh;border-radius:22px}
