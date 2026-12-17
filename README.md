@@ -1,4 +1,4 @@
-# Sonar — versão 1.27.7.7
+# Sonar — versão 1.28.1
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular).
 
