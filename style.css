@@ -925,7 +925,7 @@ html.dsk.lfs #ctr{overflow:hidden;position:relative}
 @keyframes flyR{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}@keyframes flyL{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
 #svp.up{animation:slideUp .22s ease-out both}
 @keyframes slideUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-#cm{animation:none!important}
+
 .scg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:4px 0 18px}
 html.dsk .scg{grid-template-columns:repeat(4,minmax(0,1fr))}
 .scc{display:flex;align-items:center;gap:10px;height:56px;border-radius:8px;background:rgba(128,128,128,.18);overflow:hidden;text-align:left;color:var(--tx);position:relative;padding-right:8px}
@@ -1117,3 +1117,6 @@ html.dtb #lnav .lbrand{display:none}html.dtb.dsk #app{padding-top:48px!important
 .erel:not([data-tab=info]) :is(.apk[data-alb],.rsl2){display:none}
 html:not(.dsk) #sh.kbd{align-items:flex-start!important;padding-bottom:0!important}html:not(.dsk) #sh.kbd .shc{margin-top:calc(var(--st) + 40px);max-height:46vh;border-radius:22px}
 html:not(.dsk) #svp.sheetm.kbd{top:calc(var(--st) + 40px)!important;bottom:auto!important;max-height:46vh;border-radius:22px}
+/* 1.28.3 */
+.rsl2 input,.rsl input{width:auto!important;flex:none;margin:0!important}.rsl2,.rsl{justify-content:flex-start}
+html.dsk .trg,html.dsk .trs{max-width:620px;margin-left:auto;margin-right:auto}
