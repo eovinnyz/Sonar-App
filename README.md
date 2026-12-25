@@ -1,8 +1,12 @@
-# Sonar — versão 1.29.0
+# Sonar — versão 1.29.1
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular).
 
 ## Histórico das mudanças principais
+- **1.29.1** — Studio: Conteúdo em grade (4 por linha no PC, depois desce para a linha de baixo); ao clicar numa música abre o painel com gráfico de visualizações, 7 dias / 28 dias / Desde a publicação e valores ao passar o mouse; seletor de artista com foto e busca; Escolha do artista com capas dos álbuns; player de baixo continua visível e o Studio fica acima dele.
+- Histórico de reproduções por dia e hora (tabela `play_log`, rode o `supabase-artistas.sql` de novo). O que já foi tocado antes entra só no total.
+- Página do artista: só o nome na foto (foto mais para baixo), Seguir logo abaixo, o resto fica no Sobre. Em álbum de outra pessoa, o artista aparece só com a faixa dele, como single.
+- Upload saiu do início do Sonar (fica no Studio, só para admins). Corrigido o bug dos títulos e participações (conflito de nomes de estilo).
 - **1.29.0** — **Sonar Studio** (painel do artista, estilo YouTube Studio): Painel, Conteúdo, Análises, Escolha do artista e Upload (só admins). Abre com a logo S Studio e tem endereços próprios, como `/mc-jiboga/studio/analytics`, com página 404 própria. O botão fica na Conta, no lugar dos Recentes (que agora estão na Cápsula sonora).
 - **Vincular conta a um artista**: Conta → "Sou artista", digita o código (ex.: `MC Jiboga#0001`, aparece no editor do artista). O admin aprova no Painel do Studio. Depois de aprovado, a foto de perfil da conta passa a ser a foto do artista. **Rode `supabase-artistas.sql` no Supabase.**
 - **Página do artista nova**: foto com foco no rosto (o admin toca no rosto no editor do artista), Escolha do artista com mensagem, Discografia com filtros (Lançamentos populares, Álbuns, Singles e EPs) e "Mostrar tudo".
