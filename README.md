@@ -1,8 +1,12 @@
-# Sonar — versão 1.29.2
+# Sonar — versão 1.29.3
 
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular).
 
 ## Histórico das mudanças principais
+- **1.29.3** — Studio: Upload e Editar (faixa ou álbum) abrem dentro do painel do Studio; página Sobre; busca (lupa) no Conteúdo; Por faixa em cartões, 4 por linha; menu da conta no canto direito (foto, Administrador/Artista/Ouvinte, Configurações, Sair); botão de sair em formato de pílula; barra do player some durante o loading; o Studio fecha ao tocar na barra do player, no menu de baixo ou na letra em tela cheia; a posição da barra de abas no celular se mantém.
+- Painel da faixa: gráfico começa pelo total já acumulado (antes do histórico) e mostra quem ouviu e os dias com mais reproduções. **Rode a parte nova do `supabase-artistas.sql`.**
+- Página do artista: foco do rosto com círculo arrastável e tamanho do rosto (a foto é centralizada no rosto em qualquer tela), seguidores e reproduções ao lado do Seguir, "Mostrar tudo" abre a discografia em página inteira por álbum.
+- Janelas de editar letra maiores, no estilo do Sonar.
 - **1.29.2** — Studio, Conteúdo: opção Por álbum (padrão, com capa pequena e faixas listadas embaixo) ou Por faixa. Sem espaço entre o Studio e a barra do player.
 - **1.29.1** — Studio: Conteúdo em grade (4 por linha no PC, depois desce para a linha de baixo); ao clicar numa música abre o painel com gráfico de visualizações, 7 dias / 28 dias / Desde a publicação e valores ao passar o mouse; seletor de artista com foto e busca; Escolha do artista com capas dos álbuns; player de baixo continua visível e o Studio fica acima dele.
 - Histórico de reproduções por dia e hora (tabela `play_log`, rode o `supabase-artistas.sql` de novo). O que já foi tocado antes entra só no total.
