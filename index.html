@@ -10,7 +10,7 @@
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#000000"><meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1.29.2">
+<link rel="stylesheet" href="style.css?v=1.29.3">
 </head>
 <body>
 <div id="sp"><img src="assets/logo-loading.webp" alt="Sonar"><div class="bar"><i></i></div></div>
@@ -28,11 +28,11 @@
 <div id="pf"><div class="cfh" style="padding:calc(10px + env(safe-area-inset-top,0px)) 16px 0"><button class="ic" data-a="pfx" aria-label="Voltar" style="font-size:28px">‹</button></div><div class="pfm"><h2>Ainda não temos central de perfil.</h2><div class="s">Aguarde.</div></div></div>
 <div id="cf"></div>
 <div id="np"></div>
-<div id="am"><div><label>Nome do artista</label><input id="a1"><label>Descrição</label><textarea id="a2" rows="4"></textarea><button id="aph">Escolher foto do artista</button><label class="s" style="display:block;margin:10px 0 4px">Foco da foto (toque no rosto)</label><div id="afc" style="position:relative;height:150px;border-radius:12px;background-size:cover;background-color:rgba(128,128,128,.2);cursor:crosshair;overflow:hidden"><i id="afd" style="position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px rgba(0,0,0,.5)"></i></div><div class="s" id="acode" style="margin:8px 0"></div><label style="display:block;margin:8px 0"><input type="checkbox" id="a3" style="width:auto;margin:0 8px 0 0;display:inline">Verificado</label><div class="acts"><button id="ac">Cancelar</button><button class="pri" id="as">Salvar</button></div></div></div>
+<div id="am"><div><label>Nome do artista</label><input id="a1"><label>Descrição</label><textarea id="a2" rows="4"></textarea><button id="aph">Escolher foto do artista</button><label class="s" style="display:block;margin:10px 0 4px">Posicione o círculo no rosto</label><div id="afc" style="position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;background:#111 center/100% 100% no-repeat;overflow:hidden;touch-action:none;cursor:grab"><i id="afd" style="position:absolute;aspect-ratio:1;border-radius:50%;border:3px solid #fff;transform:translate(-50%,-50%);box-shadow:0 0 0 999px rgba(0,0,0,.55);pointer-events:none"></i></div><label class="s" style="display:block;margin:8px 0 0">Tamanho do rosto</label><input type="range" id="afr" min="8" max="45" value="20" style="width:100%;margin:4px 0 0"><div class="s" id="acode" style="margin:8px 0"></div><label style="display:block;margin:8px 0"><input type="checkbox" id="a3" style="width:auto;margin:0 8px 0 0;display:inline">Verificado</label><div class="acts"><button id="ac">Cancelar</button><button class="pri" id="as">Salvar</button></div></div></div>
 <div id="lm"><div><label>Letra (para tempo real, comece a linha com [min:seg])</label><textarea id="l1" rows="10"></textarea><button id="lt">Inserir tempo atual na linha</button><div class="acts"><button id="lc">Cancelar</button><button class="pri" id="ls">Salvar</button></div></div></div>
 <input type="file" id="fc" accept="image/*" hidden>
 <input type="file" id="uf" accept="audio/*,.mp3,.m4a,.flac,.wav,.ogg,.aac,.opus" multiple hidden>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jsmediatags/3.9.5/jsmediatags.min.js"></script>
-<script src="script.js?v=1.29.2"></script>
+<script src="script.js?v=1.29.3"></script>
 </body>
 </html>
