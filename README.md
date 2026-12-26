@@ -1,8 +1,11 @@
-# Sonar — versão 1.29.3
-
+# Sonar — versão 1.29.3.2
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular).
 
 ## Histórico das mudanças principais
+- **1.29.3.2** — Corrigido: a página de editar aberta no Studio não fica mais aberta no Sonar normal depois de sair do Studio.
+- **1.29.3.1** — **Músicas casadas**: no upload (aba Faixas) e na edição de álbum (aba Faixas e aba Informações) dá para adicionar música que já está no Sonar ou casar um álbum inteiro (ex.: álbum e deluxe). Elas usam o mesmo arquivo do Drive, sem duplicar, e apagar uma delas não apaga o arquivo que outra ainda usa.
+- Vínculo de artista agora é por nome de usuário (só a conta que digitou o código fica vinculada). Em Conta → "Vínculo de artista" a pessoa vê, cola o código ou desvincula.
+- Studio: editar informações do artista agora fica na página Sobre do Studio (foto com círculo, nome, descrição e verificado) e saiu da página do artista; sem "Voltar" duplicado; upload sem Voltar; barra do player com fundo sólido; título da aba corrigido; menu da conta sem "Sair" repetido.
 - **1.29.3** — Studio: Upload e Editar (faixa ou álbum) abrem dentro do painel do Studio; página Sobre; busca (lupa) no Conteúdo; Por faixa em cartões, 4 por linha; menu da conta no canto direito (foto, Administrador/Artista/Ouvinte, Configurações, Sair); botão de sair em formato de pílula; barra do player some durante o loading; o Studio fecha ao tocar na barra do player, no menu de baixo ou na letra em tela cheia; a posição da barra de abas no celular se mantém.
 - Painel da faixa: gráfico começa pelo total já acumulado (antes do histórico) e mostra quem ouviu e os dias com mais reproduções. **Rode a parte nova do `supabase-artistas.sql`.**
 - Página do artista: foco do rosto com círculo arrastável e tamanho do rosto (a foto é centralizada no rosto em qualquer tela), seguidores e reproduções ao lado do Seguir, "Mostrar tudo" abre a discografia em página inteira por álbum.
