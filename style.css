@@ -1226,3 +1226,15 @@ html.stuo:not(.dsk) .mnav{background:var(--bg2)}
 #sxslot #cf .arow2,#sxslot #cf .cr{background:var(--bg2);border:1px solid var(--ln);border-radius:16px;padding:14px 16px;margin:0 0 10px}
 #sxslot [data-a=relSave],#sxslot [data-a=relDel]{display:none!important}
 .upc.big{position:relative;display:block;padding:0}.upc.big .cv{width:100%;height:100%;border-radius:8px}.upc.big .upcm{position:absolute;right:6px;bottom:6px;width:26px;height:26px;border-radius:50%;background:var(--ac);color:var(--act);display:grid;place-items:center;font-weight:800}
+
+.sxs nav button svg,.sxback svg,.sxit svg{fill:currentColor!important}.sxs nav button svg{color:var(--tx)}
+.sxs nav button.on span,.sxs nav button.on{color:var(--tx)}
+#sxslot .etabs{display:none!important}.etb{margin:14px 0 10px}
+.sxpl2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}@media(max-width:1100px){.sxpl2{grid-template-columns:1fr}.sxrp{order:-1}}
+.sxrp{background:var(--bg2);border:1px solid var(--ln);border-radius:22px;padding:16px}.sxrph{display:flex;justify-content:flex-end}.sxrph .lnk{margin:0}
+.sxrpf{display:flex;flex-direction:column;align-items:center;gap:4px;margin:6px 0 10px}.sxrpf .av{width:96px!important;height:96px!important}.sxrpf b{font-size:18px}.sxrpf small{color:var(--mu)}
+.sxtwo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:14px 0}@media(max-width:800px){.sxtwo{grid-template-columns:1fr}}
+.sxfh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.sxfh h3{margin:0;flex:1}.sxcn{font-style:normal;color:var(--mu);font-weight:500;margin-left:4px}
+.soonc{position:relative;display:block}.soonc .cdn{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.soonc.big{max-width:320px}.soonc.big .cv{width:100%;height:auto;aspect-ratio:1;border-radius:16px}.soonc.big .cdn{font-size:18px;padding:8px 16px;left:50%;transform:translateX(-50%);bottom:14px}
+.soonr{display:flex;gap:14px;padding:10px 4px;border-bottom:1px solid var(--ln)}.soonr i{font-style:normal;color:var(--mu);width:22px}.soonr span{filter:blur(6px);user-select:none}
