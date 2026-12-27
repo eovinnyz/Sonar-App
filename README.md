@@ -1,7 +1,20 @@
-# Sonar — versão 1.29.3.2
+# Sonar — versão 1.29.5
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular).
 
 ## Histórico das mudanças principais
+- **1.29.5** — **Seguidores com histórico**: o Painel mostra o total e quem entrou e saiu em 7, 28 e 90 dias, com gráfico. **Rode de novo o `supabase-artistas.sql`** (tabela `follow_log` e coluna nova em `play_log`).
+- **Quem está ouvindo** separa seguidores e não seguidores (só o nome).
+- **Datas**: lançamento com data no futuro some das listas e aparece em "Em breve" com contagem regressiva; a página mostra as faixas escondidas ("aparecerão aqui em breve") e liberta sozinha na hora. Mudar a data de um álbum para trás reordena os lançamentos (a ordem usa a data de lançamento).
+- **Studio**: ícones na cor do texto; abas do editar (Detalhes, Faixas, Letras, Artistas) na lateral; Analytics ao lado; coluna direita no Painel com perfil, Configurações e as 3 mais tocadas (músicas e álbuns); só uma Configurações; ⋮ Excluir não muda mais de aba; "Casar álbum inteiro" só na aba Faixas.
+- **Adicionar do dispositivo**: botão na aba Faixas do editar para incluir faixa nova num álbum já criado.
+- **1.29.4** — **Sonar Studio redesenhado**: lateral com logo, seletor de artista, Painel, Análises, Conteúdo, Personalização e Upload (admin), com Configurações e Sair embaixo. Título da aba: "Conteúdo · Sonar Studio".
+- **Painel**: boas-vindas, músicas e álbuns mais tocados, últimos lançamentos, tempo ouvido (gráfico), seguidores, o que o público ouve (gêneros), principais idiomas de letra e marcações de interesse.
+- **Análises**: cartões das 5 mais tocadas e dos 5 álbuns mais tocados, e busca (música ou álbum) tolerante a erros.
+- **Conteúdo**: ao abrir uma faixa ou álbum a lateral vira "Conteúdo do canal" (seta de voltar) com Detalhes (editar, com Desfazer, Salvar e ⋮ Excluir), Analytics e Artistas.
+- **Personalização**: junta Sobre o artista e Escolha do artista.
+- **Configurações** na janela do meio do Studio. Conta unificada: foto, nome, tipo e vínculo de artista (com o botão Conectar) ficam em Configurações → Conta, no Sonar e no Studio. Saiu o "Adicionar conta".
+- Botões "Casar álbum inteiro", "Adicionar música existente" no estilo do "Adicionar pessoa"; capa do álbum maior; no editar a capa se troca tocando nela.
+- Fica para a 1.29.5: histórico de seguidores (ganhos e perdas em 7, 28 e 90 dias).
 - **1.29.3.2** — Corrigido: a página de editar aberta no Studio não fica mais aberta no Sonar normal depois de sair do Studio.
 - **1.29.3.1** — **Músicas casadas**: no upload (aba Faixas) e na edição de álbum (aba Faixas e aba Informações) dá para adicionar música que já está no Sonar ou casar um álbum inteiro (ex.: álbum e deluxe). Elas usam o mesmo arquivo do Drive, sem duplicar, e apagar uma delas não apaga o arquivo que outra ainda usa.
 - Vínculo de artista agora é por nome de usuário (só a conta que digitou o código fica vinculada). Em Conta → "Vínculo de artista" a pessoa vê, cola o código ou desvincula.
