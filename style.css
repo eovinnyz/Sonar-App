@@ -1194,7 +1194,7 @@ html.stld #bar{visibility:hidden}
 .lkr .cv{width:44px;height:44px;border-radius:8px;flex:none}.lkr .in{flex:1;min-width:0;display:flex;flex-direction:column}.lkr b,.lkr small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lkr small{color:var(--mu);font-size:12px}
 .lkw .acts{justify-content:flex-end}.lkb{padding:6px 0}
 
-html.stuo #bar{background:var(--bg)!important;border-top:1px solid var(--ln)!important}
+html.stuo.dsk #bar{background:var(--bg)!important;border-top:1px solid var(--ln)!important}
 html.stuo:not(.dsk) .mnav{background:var(--bg2)}
 #sxslot .bkb{display:none!important}
 .sxabt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:start}@media(max-width:800px){.sxabt{grid-template-columns:1fr}}
@@ -1246,3 +1246,8 @@ html.stuo:not(.dsk) .mnav{background:var(--bg2)}
 #stu.out{animation:sxOut .26s ease forwards}@keyframes sxOut{to{opacity:0;transform:translateY(28px) scale(.98)}}
 .sxitc{position:relative}.sxplay{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;background:var(--ac);color:var(--act);display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.45)}.sxplay svg{width:20px;height:20px;fill:currentColor!important}
 @media(max-width:800px){.sxs{padding-bottom:8px!important}.sxm{overflow-x:hidden}.sxabt>*,.sxabr,.sxabl{min-width:0;max-width:100%}.sxabt input,.sxabt textarea,.sxabt select{max-width:100%}.sxc{overflow:hidden}.sxfc{max-width:100%}.sxbt{flex-direction:row;margin:0;order:4}}
+
+.sxnm{background:none;color:var(--tx);text-align:left;cursor:pointer}.sxnm i{display:none;font-style:normal;opacity:.6;margin-left:auto}
+.sxme.m,.sxmm.m{display:none}.sxs{position:relative}
+#sxslot #up .etabs{display:flex!important}
+@media(max-width:800px){.sxtop{display:none!important}.sxbt{display:none!important}.sxme.m{display:flex;padding:3px;margin-left:auto;order:3}.sxmm.m{display:block;position:absolute;right:12px;top:62px;z-index:8}.sxnm{padding:8px 12px;border-radius:14px;background:var(--bg2);border:1px solid var(--ln);flex:1;order:2}.sxnm i{display:inline}.sxsw{order:2;flex:1;min-width:0}.sxlg{order:1}}
