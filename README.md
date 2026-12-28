@@ -1,7 +1,17 @@
-# Sonar — versão 1.29.5
+# Sonar — versão 1.29.5.2
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular).
 
 ## Histórico das mudanças principais
+- **1.29.5.2** — **Voltou o botão de aprovar vínculo de artista**: o cartão "Pedidos de vínculo" (Aprovar e Recusar) está no Painel do Studio, para o administrador. O Studio atualiza os pedidos ao abrir.
+- Upload no Studio: as abas Informações, Faixas, Letras e Artistas e colaboradores voltaram (a regra que escondia as abas do editar escondia as do upload também).
+- Celular: sem a faixa preta atrás do player e do menu de baixo; "Sair do Studio" saiu do topo; a conta e o menu (Configurações e Sair do Studio) ficam no topo, ao lado do artista. Artista comum vê só o chip do artista, com o mesmo menu.
+- **1.29.5.1** — Studio no celular: sumiu a faixa preta que crescia com a música tocando (o espaço do player estava sendo somado no topo); a Personalização não sai mais da tela.
+- Nomes de álbuns em "Por álbum" alinhados à esquerda.
+- Tela cheia e letra em tela cheia da barra do player funcionam sem sair do Studio. Tocar o nome da faixa, o menu de baixo ou abrir página fecha o Studio com animação.
+- "Salvar em" da barra do player desliza para cima (como o Conectar).
+- Ícone de microfone novo (segue a cor do texto) na barra do player e em Letras no Studio.
+- Botão de tocar na capa do "Conteúdo do canal".
+- Upload no Studio não herda mais a tela de busca do Sonar.
 - **1.29.5** — **Seguidores com histórico**: o Painel mostra o total e quem entrou e saiu em 7, 28 e 90 dias, com gráfico. **Rode de novo o `supabase-artistas.sql`** (tabela `follow_log` e coluna nova em `play_log`).
 - **Quem está ouvindo** separa seguidores e não seguidores (só o nome).
 - **Datas**: lançamento com data no futuro some das listas e aparece em "Em breve" com contagem regressiva; a página mostra as faixas escondidas ("aparecerão aqui em breve") e liberta sozinha na hora. Mudar a data de um álbum para trás reordena os lançamentos (a ordem usa a data de lançamento).
