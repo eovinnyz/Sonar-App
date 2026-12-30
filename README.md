@@ -2,6 +2,18 @@
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular).
 
 ## Histórico das mudanças principais
+- **1.30.0** — **Produzir (Beta)** no Studio, só para o administrador e só no PC. Um projeto = uma música.
+- Importar áudio (botão ou arrastar), linha do tempo com waveform, tocar/pausar, cursor, zoom, mover e aparar clips, cortar (tecla S), excluir (Delete), mover clip entre faixas, ímã, mixer por faixa (volume, pan, mudo, solo) e volume geral.
+- **Sem botão Salvar**: "Gerar mixagem final" abre um player, dá para baixar em WAV 16 ou 24 bits, e o app pergunta se o download funcionou antes de limpar o projeto.
+- **Arquivo de projeto (.sonarproj)**: "Baixar projeto" e "Importar projeto" reabrem tudo como estava.
+- Aviso ao sair da DAW dentro do app, com botões para baixar a mixagem ou o projeto. O navegador mostra o aviso padrão ao fechar a aba.
+- Ainda não tem: gravação, efeitos, masterização, automação, MIDI, desfazer. A DAW é o arquivo `daw.js` (carregado só quando você abre Produzir); precisa subir junto.
+- **1.29.6** — **Em breve**: destaque na tela inicial (como o "Novo lançamento de") com capa, tempo restante ao lado do play e do adicionar (desativados até a hora). O restante dos agendados fica na prateleira "Em breve".
+- **Corrigido**: administrador deixava de ver o lançamento agendado depois de atualizar a página. O catálogo agora também guarda o que está escondido.
+- **Permissão por lançamento**: ao lado da data (no upload e no editar) tem a opção "o artista dono já pode ver antes da hora". Com ela marcada, quem está conectado ao artista vê igual ao administrador.
+- **Logos em arquivos**: a logo do Studio (canto e loading) e o ícone de microfone ficam em `assets/studio-logo.webp` e `assets/mic.png`. Para trocar, substitua o arquivo e mude o `?v=` no código se o navegador guardar a antiga.
+- **Efeito de pop**: restou só no botão Seguindo (a classe `pop` era a mesma da caixinha flutuante e deformava os botões).
+- "Ver tudo" da discografia sem reproduções (ficam só nas Mais ouvidas do artista).
 - **1.29.5.2** — **Voltou o botão de aprovar vínculo de artista**: o cartão "Pedidos de vínculo" (Aprovar e Recusar) está no Painel do Studio, para o administrador. O Studio atualiza os pedidos ao abrir.
 - Upload no Studio: as abas Informações, Faixas, Letras e Artistas e colaboradores voltaram (a regra que escondia as abas do editar escondia as do upload também).
 - Celular: sem a faixa preta atrás do player e do menu de baixo; "Sair do Studio" saiu do topo; a conta e o menu (Configurações e Sair do Studio) ficam no topo, ao lado do artista. Artista comum vê só o chip do artista, com o mesmo menu.
