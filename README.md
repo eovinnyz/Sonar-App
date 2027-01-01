@@ -2,6 +2,12 @@
 Player de música estilo Spotify feito para o grupo de amigos. Roda no navegador (PC e celular).
 
 ## Histórico das mudanças principais
+- **1.30.1** — DAW beta 2 (Produzir, só admin e PC): BPM do projeto com Tap, compasso, régua em compassos e grade nas batidas, metrônomo (tecla M), detecção de BPM nos áudios importados (botão BPM usa no projeto); painel Sons ao lado (o áudio importado fica lá: ouvir, arrastar para a linha do tempo ou "+ DAW"); gravação pelo microfone (● na barra ou ● na faixa para armar, escolha da entrada em Entrada); efeitos por faixa (EQ, compressor, reverb, delay, distorção, chorus); masterização com 8 presets, intensidade, graves/médios/agudos e prévia ligada/desligada; na mixagem final dá para ouvir com a master, aparar início e fim, fades, ganho e normalizar antes de baixar. O arquivo de projeto guarda tudo isso. A linha vermelha do tempo agora passa por baixo das informações da faixa.
+Reprodução só conta quando a faixa é ouvida até quase o fim (90%).
+SongTree: o botão da faixa que está tocando vira pausa; tocar outra faixa muda a árvore para ela e mostra se o artista de onde você veio participa; o nome do artista abre o perfil; corrigidas as capas com moldura (conflito de estilo com o Studio).
+Vínculo: agora existe Conectar e Desconectar (voltar a ser ouvinte). Conectado, a foto e o nome ficam bloqueados; trocar o nome de quem tem vínculo pede confirmação e desfaz o vínculo. A foto do artista aparece também no cantinho do Sonar. Nova seção Vínculos no Studio (admin) para ver, aprovar e desvincular.
+App desktop: o login do Google agora abre numa janelinha dentro do app (antes abria no navegador e não voltava). Precisa gerar o .exe de novo.
+O ícone de microfone voltou para dentro do código; assets só com as logos.
 - **1.30.0** — **Produzir (Beta)** no Studio, só para o administrador e só no PC. Um projeto = uma música.
 - Importar áudio (botão ou arrastar), linha do tempo com waveform, tocar/pausar, cursor, zoom, mover e aparar clips, cortar (tecla S), excluir (Delete), mover clip entre faixas, ímã, mixer por faixa (volume, pan, mudo, solo) e volume geral.
 - **Sem botão Salvar**: "Gerar mixagem final" abre um player, dá para baixar em WAV 16 ou 24 bits, e o app pergunta se o download funcionou antes de limpar o projeto.
